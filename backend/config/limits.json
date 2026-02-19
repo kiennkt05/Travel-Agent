@@ -1,0 +1,10 @@
+{
+    "requests": {
+        "minute": 30,
+        "day": 1000
+    },
+    "tokens": {
+        "minute": 8000,
+        "day": 200000
+    }
+}
